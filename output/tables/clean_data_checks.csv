@@ -1,0 +1,11 @@
+check,passed
+subject_count,TRUE
+record_key_unique,TRUE
+nonnegative_time,TRUE
+one_dose_per_subject,TRUE
+observation_dv_positive,TRUE
+wt_complete_and_in_range,TRUE
+egfr_complete_and_in_range,TRUE
+dose_set_expected,TRUE
+food_set_expected,TRUE
+cyp_set_expected,TRUE

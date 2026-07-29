@@ -1,0 +1,9 @@
+# Local compiler fallback for rxode2 model compilation on this Windows host.
+# Rtools is already installed; using an absolute compiler path avoids PATH
+# differences between the interactive R process and the make subprocess.
+CC = C:/rtools45/x86_64-w64-mingw32.static.posix/bin/gcc.exe
+CXX = C:/rtools45/x86_64-w64-mingw32.static.posix/bin/g++.exe
+CXX11 = $(CXX)
+CXX14 = $(CXX)
+CXX17 = $(CXX)
+PATH = /c/rtools45/x86_64-w64-mingw32.static.posix/bin:/c/rtools45/usr/bin:/c/Windows/System32:/c/Windows

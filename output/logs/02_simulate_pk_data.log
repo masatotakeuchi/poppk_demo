@@ -1,0 +1,4 @@
+2026-07-28 15:20:22 [INFO] Simulating two-compartment oral PK data with rxode2 
+2026-07-28 15:20:25 [INFO] Simulation complete: 180 subjects, 1320 records, 1140 observations, BLQ 3.16% 
+2026-07-28 15:23:10 [INFO] Simulating two-compartment oral PK data with rxode2 
+2026-07-28 15:23:12 [INFO] Simulation complete: 180 subjects, 1320 records, 1140 observations, BLQ 3.16% 

@@ -1,0 +1,11 @@
+variable,level,N
+DOSE_mg,100,60
+DOSE_mg,200,60
+DOSE_mg,50,60
+FOOD,fasted,90
+FOOD,fed,90
+CYP,EM,108
+CYP,IM,54
+CYP,PM,18
+SAMPLING,rich,60
+SAMPLING,sparse,120

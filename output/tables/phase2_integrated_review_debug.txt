@@ -1,0 +1,11 @@
+Phase 2 integrated review flags
+===============================
+
+These are review flags, not automatic rejection rules.
+Models with eta shrinkage >30%: S1_1C_combined_full_IIV, S2_2C_combined_full_IIV, R1_2C_additive, R2_2C_proportional, R3_2C_combined, I3_2C_IIV_CL_Vc_KA, I4_2C_IIV_CL_Vc_corr_KA
+Models with maximum RSE >50%: 
+Models with condition number >1000: 
+
+Selection requires review of residual trends, individual fits, RSE, shrinkage,
+covariance/gradient warnings, parameter correlations, and pharmacological
+plausibility in addition to OFV/AIC/BIC.

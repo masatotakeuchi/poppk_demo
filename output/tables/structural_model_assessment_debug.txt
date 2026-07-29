@@ -1,0 +1,12 @@
+Structural model assessment
+===========================
+
+The decision must integrate likelihood, residual patterns, individual fits,
+parameter precision, eta shrinkage, covariance/gradient diagnostics, and
+pharmacological plausibility. OFV alone is not a selection rule.
+
+S1 status: Completed with warnings; OFV -356.790; max RSE NA%; max eta shrinkage 61.8%.
+S2 status: Completed with warnings; OFV -583.408; max RSE NA%; max eta shrinkage 57.7%.
+
+Review the saved residual and representative-individual plots before adopting
+the 2-compartment model. A lower OFV supports but does not establish 2C behavior.

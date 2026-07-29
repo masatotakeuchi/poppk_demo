@@ -1,0 +1,7 @@
+item,value
+R,R version 4.6.0 (2026-04-24 ucrt)
+platform,x86_64-w64-mingw32
+make,C:\rtools45\usr\bin\make.exe
+gcc,C:\rtools45\X86_64~1.POS\bin\gcc.exe
+R_MAKEVARS_USER,C:/Users/takeu/OneDrive/Github/poppk_demo/config/Makevars.win
+rxode2_compile_smoke_test,ok

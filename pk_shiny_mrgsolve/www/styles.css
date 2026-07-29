@@ -1,0 +1,151 @@
+body {
+  background: #f5f7fb;
+  color: #172033;
+}
+
+.container-fluid {
+  max-width: 1500px;
+}
+
+.app-header {
+  margin: 16px 0 20px;
+  padding: 18px 24px;
+  color: white;
+  border-radius: 12px;
+  background: linear-gradient(120deg, #153e75, #2563eb);
+  box-shadow: 0 8px 24px rgba(30, 64, 175, 0.18);
+}
+
+.app-header h1 {
+  margin: 0 0 6px;
+  font-size: 30px;
+  font-weight: 700;
+}
+
+.app-header p {
+  margin: 0;
+  opacity: 0.9;
+}
+
+.well {
+  background: white;
+  border: 1px solid #dbe3f0;
+  border-radius: 12px;
+  box-shadow: 0 4px 16px rgba(15, 23, 42, 0.06);
+}
+
+.tab-content {
+  min-height: 650px;
+  padding: 20px;
+  background: white;
+  border: 1px solid #dbe3f0;
+  border-top: none;
+  border-radius: 0 0 12px 12px;
+}
+
+.button-row {
+  display: flex;
+  gap: 8px;
+  margin: 16px 0 10px;
+}
+
+.button-row .btn {
+  flex: 1;
+}
+
+#download_csv {
+  width: 100%;
+  margin-bottom: 12px;
+}
+
+#clear_comparison {
+  width: 100%;
+  margin-bottom: 10px;
+}
+
+.scenario-list {
+  max-height: 170px;
+  margin-top: 8px;
+  padding-left: 22px;
+  overflow-y: auto;
+  font-size: 12px;
+  color: #334155;
+}
+
+.scenario-list li {
+  margin-bottom: 5px;
+}
+
+.comparison-table {
+  overflow-x: auto;
+  margin-bottom: 28px;
+}
+
+.comparison-table table {
+  min-width: 1500px;
+  white-space: nowrap;
+}
+
+.validation-box pre {
+  margin: 8px 0 0;
+  padding: 0;
+  border: none;
+  background: transparent;
+  color: inherit;
+  white-space: pre-wrap;
+}
+
+.simulation-status {
+  margin-top: 12px;
+  padding: 10px;
+  font-size: 12px;
+  color: #475569;
+  background: #eef2f7;
+  border-radius: 8px;
+}
+
+.simulation-status.success {
+  color: #166534;
+  background: #dcfce7;
+}
+
+.rate-explanation,
+.unit-note {
+  margin: 8px 0 18px;
+  padding: 12px 14px;
+  background: #eff6ff;
+  border-left: 4px solid #2563eb;
+}
+
+.equation-block {
+  padding: 16px;
+  font-size: 14px;
+  line-height: 1.7;
+  background: #0f172a;
+  color: #e2e8f0;
+  border-radius: 8px;
+}
+
+.parameter-table {
+  max-width: 900px;
+}
+
+.simulation-table {
+  max-height: 650px;
+  overflow: auto;
+  font-size: 12px;
+}
+
+.simulation-table table {
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .app-header h1 {
+    font-size: 24px;
+  }
+
+  .tab-content {
+    padding: 12px;
+  }
+}

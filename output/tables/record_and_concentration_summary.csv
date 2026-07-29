@@ -1,0 +1,11 @@
+metric,value
+subjects,180
+total_records,1320
+dosing_records,180
+observation_records,1140
+rich_observations,540
+sparse_observations,600
+concentration_min_mg_L,9.5271e-4
+concentration_max_mg_L,5.81211343
+blq_observations,36
+blq_rate_percent,3.1578947368421053

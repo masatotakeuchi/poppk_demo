@@ -1,0 +1,9 @@
+# Conditional local fallback for the existing Rtools 4.5 installation.
+# R/load_models.R only selects this file when the compiler path exists.
+CC = C:/rtools45/x86_64-w64-mingw32.static.posix/bin/gcc.exe
+CXX = C:/rtools45/x86_64-w64-mingw32.static.posix/bin/g++.exe
+CXX11 = $(CXX)
+CXX14 = $(CXX)
+CXX17 = $(CXX)
+PATH = /c/rtools45/x86_64-w64-mingw32.static.posix/bin:/c/rtools45/usr/bin:/c/Windows/System32:/c/Windows
+

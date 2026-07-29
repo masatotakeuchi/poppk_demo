@@ -1,0 +1,39 @@
+structural_model:
+  description: Oral one-dose, first-order absorption and elimination, two compartments
+  CL_L_h: 8
+  Vc_L: 25
+  Q_L_h: 12
+  Vp_L: 80
+  KA_h_1: 1.3
+  bioavailability_F: 1
+
+covariate_model:
+  wt_reference_kg: 70
+  wt_exponent_CL: 0.75
+  wt_exponent_Vc: 1.0
+  egfr_reference_ml_min_1_73m2: 90
+  theta_RF: 0.35
+  cyp_factor:
+    EM: 1.00
+    IM: 0.75
+    PM: 0.50
+  food_factor_KA:
+    fasted: 1.00
+    fed: 0.55
+
+iiv:
+  distribution: diagonal log-normal
+  cv:
+    CL: 0.30
+    Vc: 0.25
+    KA: 0.45
+  correlation:
+    CL_Vc: 0
+    CL_KA: 0
+    Vc_KA: 0
+
+residual_error:
+  model: combined normal error with positive-value resampling
+  proportional_sd: 0.20
+  additive_sd_mg_l: 0.01
+

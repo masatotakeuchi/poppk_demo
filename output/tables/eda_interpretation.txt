@@ -1,0 +1,6 @@
+Two-compartment visual signal: visible. The dose-normalized rich-profile log slope was -0.1199/h at 4-12 h and -0.0529/h at 12-48 h.
+Food effect signal: visible. Median observed Tmax fasted/fed = 1.01/1.48 h; median dose-normalized Cmax fasted/fed = 0.018366/0.016044.
+CYP effect signal: visible. Median dose-normalized 48 h concentration EM/IM/PM = 0.000335/0.000704/0.001300.
+eGFR effect signal: weak/not clear. Spearman rho between eGFR and log dose-normalized 48 h concentration = -0.171.
+WT-on-Vc early concentration signal: visible. Spearman rho between WT and log dose-normalized 0.25 h concentration = -0.343.
+These are descriptive EDA signals, not model-selection tests or estimates of covariate effects.

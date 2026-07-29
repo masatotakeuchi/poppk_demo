@@ -1,0 +1,69 @@
+R version 4.6.0 (2026-04-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Running under: Windows 11 x64 (build 26200)
+
+Matrix products: default
+  LAPACK version 3.12.1
+
+locale:
+[1] C
+system code page: 65001
+
+time zone: Etc/GMT-9
+tzcode source: internal
+
+attached base packages:
+[1] stats     graphics  grDevices utils     datasets  methods   base     
+
+loaded via a namespace (and not attached):
+ [1] generics_0.1.4        tidyr_1.3.2           lattice_0.22-9       
+ [4] hms_1.1.4             digest_0.6.39         magrittr_2.0.5       
+ [7] evaluate_1.0.5        grid_4.6.0            RColorBrewer_1.1-3   
+[10] fastmap_1.2.0         lotri_1.0.4           qs2_0.2.2            
+[13] rxode2ll_2.0.14       backports_1.5.1       rxode2_5.1.2         
+[16] purrr_1.2.2           scales_1.4.0          cli_3.6.6            
+[19] rlang_1.2.0           crayon_1.5.3          bit64_4.8.2          
+[22] cachem_1.1.0          yaml_2.3.12           tools_4.6.0          
+[25] parallel_4.6.0        tzdb_0.5.0            nlmixr2plot_5.0.1    
+[28] memoise_2.0.1         checkmate_2.3.4       dplyr_1.2.1          
+[31] ggplot2_4.0.3         vctrs_0.7.3           R6_2.6.1             
+[34] lifecycle_1.0.5       stringfish_0.19.0     bit_4.6.0            
+[37] vroom_1.7.1           PreciseSums_0.7       pkgconfig_2.0.3      
+[40] nlmixr2_5.0.0         RcppParallel_5.1.11-2 pillar_1.11.1        
+[43] gtable_0.3.6          data.table_1.18.4     glue_1.8.1           
+[46] Rcpp_1.1.1-1.1        xfun_0.58             tibble_3.3.1         
+[49] tidyselect_1.2.1      sys_3.4.3             knitr_1.51           
+[52] farver_2.1.2          dparser_1.3.1-13      nlme_3.1-169         
+[55] readr_2.2.0           compiler_4.6.0        S7_0.2.2             
+
+Package availability:
+       package                 role installed version
+        rxode2      required_phase1      TRUE   5.1.2
+       ggplot2      required_phase1      TRUE   4.0.3
+         dplyr      required_phase1      TRUE   1.2.1
+         readr      required_phase1      TRUE   2.2.0
+         tidyr      required_phase1      TRUE   1.3.2
+         purrr      required_phase1      TRUE   1.2.2
+          yaml      required_phase1      TRUE  2.3.12
+       nlmixr2 required_later_phase      TRUE   5.0.0
+   nlmixr2plot required_later_phase      TRUE   5.0.1
+ xpose.nlmixr2 required_later_phase     FALSE    <NA>
+     patchwork             optional     FALSE    <NA>
+        quarto             optional     FALSE    <NA>
+
+rxode2 compile smoke test: ok
+
+Phase 2 verification (2026-07-28):
+  nlmixr2est version: 6.0.1
+  nlmixr2extra version: 5.1.0
+  30-subject debug fits: 7/7 unique model parameterizations completed
+  180-subject bounded fits completed:
+    - model_1c_base
+    - model_2c_base
+    - model_2c_residual_additive
+    - model_2c_residual_proportional
+  180-subject bounded IIV fits not executed:
+    - model_2c_iiv_cl
+    - model_2c_iiv_cl_vc
+    - model_2c_iiv_correlated
+  Unbounded full fits: not completed because of execution time

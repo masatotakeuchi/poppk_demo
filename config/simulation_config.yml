@@ -1,0 +1,48 @@
+project:
+  name: popPK_nlmixr2_demo
+  phase: 1
+
+seeds:
+  covariates: 20260728
+  sampling: 20260729
+  residual: 20260730
+  qc: 20260731
+
+design:
+  n_subjects: 180
+  doses_mg: [50, 100, 200]
+  subjects_per_dose: 60
+  food_levels: [fasted, fed]
+  cyp_counts_per_dose:
+    EM: 36
+    IM: 18
+    PM: 6
+  rich_per_dose: 20
+  sparse_per_dose: 40
+
+covariates:
+  wt_kg:
+    median_target: 70
+    log_sd: 0.20
+    min: 45
+    max: 110
+  egfr_ml_min_1_73m2:
+    median_target: 90
+    sd: 22
+    min: 30
+    max: 130
+
+sampling:
+  rich_nominal_hours: [0.25, 0.5, 1, 2, 4, 8, 12, 24, 48]
+  rich_jitter_fraction: 0.08
+  sparse_windows_hours:
+    early_absorption: [0.25, 1]
+    late_absorption: [1, 3]
+    distribution: [4, 8]
+    late_distribution: [12, 24]
+    terminal: [36, 48]
+
+assay:
+  concentration_unit: mg/L
+  lloq_mg_l: 0.02
+

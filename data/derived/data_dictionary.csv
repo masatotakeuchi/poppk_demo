@@ -1,0 +1,23 @@
+variable,unit,description
+ID,-,Subject identifier
+TIME,h,Actual time since dose
+TAD,h,Time after dose
+NOMINAL_TIME,h,Nominal sampling time or window midpoint
+TIME_WINDOW,-,Sampling window label
+TIME_BIN,-,Common EDA time bin
+AMT,mg,Dose amount on dosing records
+EVID,-,"Event ID: 1 dose, 0 observation"
+CMT,-,"Compartment: 1 depot dose, 2 central observation"
+DV,mg/L,Analysis concentration; BLQ values are missing (M1 handling)
+DV_RAW,mg/L,Generated positive concentration retained for BLQ summaries
+LNDV,log(mg/L),Natural log of analysis concentration
+MDV,-,Missing dependent variable flag
+LLOQ,mg/L,Lower limit of quantification
+BLQ,-,Below-quantification flag
+DOSE_NORM_DV,(mg/L)/mg,Observed concentration divided by randomized dose
+DOSE,mg,Randomized dose
+WT,kg,Baseline body weight
+eGFR,mL/min/1.73m2,Baseline estimated glomerular filtration rate
+CYP,-,"CYP phenotype: EM, IM, or PM"
+FOOD,-,Food condition: fasted or fed
+SAMPLING,-,Sampling design: rich or sparse

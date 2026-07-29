@@ -1,0 +1,12 @@
+metric,group,value
+early_log_slope_4_12h,all_rich,-0.1199482109787497
+late_log_slope_12_48h,all_rich,-0.05292936846331678
+MEDIAN_CMAX_DN,fasted,0.01836557695
+MEDIAN_TMAX,fasted,1.0102695
+MEDIAN_CMAX_DN,fed,0.01604433695
+MEDIAN_TMAX,fed,1.481239
+spearman_eGFR_vs_log_DN_48h,all_rich,-0.17115865518199505
+spearman_WT_vs_log_DN_0.25h,all_rich,-0.34253959433175885
+median_DN_48h_by_CYP,EM,3.3465725e-4
+median_DN_48h_by_CYP,IM,7.0361755e-4
+median_DN_48h_by_CYP,PM,0.001300091175

@@ -1,0 +1,28 @@
+Environment check date: 2026-07-28
+
+R version 4.6.0 (2026-04-24 ucrt)
+Platform: x86_64-w64-mingw32/x64
+Operating system: Windows
+
+Package status after verification:
+  mrgsolve : 2.0.1
+  shiny    : 1.14.0
+  testthat : NOT INSTALLED
+  DT       : NOT INSTALLED (not required by this app)
+  ggplot2  : 4.0.3
+  bslib    : 0.11.0 (not required by this app)
+  htmltools: 0.5.9
+  dplyr    : 1.2.1 (not required by this app)
+  tidyr    : 1.3.2 (not required by this app)
+  readr    : 2.2.0 (not required by this app)
+
+No packages were installed automatically.
+All four mrgsolve models compiled successfully and the Shiny app reached its
+listening state in a clean Rscript process. Numerical checks corresponding to
+the analytical, derivative, mass-balance, non-negativity, and Michaelis-Menten
+limit tests passed. The testthat suite was not run because testthat is not installed.
+
+Scenario overlay verification:
+  - mixed-dose and mixed-model comparison metrics: PASS
+  - concentration, semi-log, dC/dt, and rate overlay plot builds: PASS
+  - Shiny add, update-by-label, and clear workflow via testServer: PASS
